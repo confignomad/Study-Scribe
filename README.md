@@ -103,3 +103,8 @@ Authoritative plan lives in
 - **Phase 8 — PDF & DOCX Export:** polished documents; Markdown stays source-of-truth.
 - **Phase 9 — Translation Support:** target-language output; original / translated / bilingual.
 - **Phase 10 — AI Study-Guide Generation:** objectives, notes, flashcards, exam tips.
+
+## Credits
+* **Concept, Design & Testing:** Ron Staples
+* **Built With:** Claude AI
+
