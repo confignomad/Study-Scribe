@@ -1,5 +1,26 @@
 # StudyScribe
 
+> ## ⚠️ This project is discontinued
+>
+> StudyScribe is **no longer being worked on**, and this repository is kept
+> only as an archive.
+>
+> After a closer review of [YouTube's Terms of Service](https://www.youtube.com/t/terms),
+> it became clear that the core idea, automatically fetching YouTube audio,
+> captions or playlist lists, conflicts with those terms. The terms do not allow
+> downloading content except through YouTube's own features, getting around
+> features that restrict copying, or automated access by scrapers or bots
+> without YouTube's written permission.
+>
+> This version used yt-dlp to list playlists and download caption tracks, so it
+> falls into that category. A planned Rust rewrite would have had the same
+> problem, so it has been cancelled.
+>
+> **Please don't use this code to download YouTube content.** It is left here
+> for reference only, as is, under the MIT license.
+
+---
+
 StudyScribe is a Python desktop application that (eventually) downloads captions
 from YouTube videos and playlists, organizes them into Markdown files, and
 exports them into study-friendly formats (PDF, DOCX, TXT, HTML, and a
